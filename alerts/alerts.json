@@ -1,0 +1,9 @@
+[
+  { "id": 1, "date": "2026-12-03", "level": "CRIT", "kind": "bug" },
+  { "id": 2, "date": "2026-12-08", "level": "SEC", "kind": "security" },
+  { "id": 3, "date": "2026-12-11", "level": "WARN", "kind": "bug" },
+  { "id": 4, "date": "2026-12-15", "level": "SEC", "kind": "security" },
+  { "id": 5, "date": "2026-12-17", "level": "CRIT", "kind": "bug" },
+  { "id": 6, "date": "2026-12-21", "level": "SEC", "kind": "security" },
+  { "id": 7, "date": "2026-12-23", "level": "CRIT", "kind": "bug" }
+]

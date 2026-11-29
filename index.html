@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advent of Refactoring</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="index">
+<main class="term wide">
+  <header>
+    <div class="prompt"><span class="ps1">elf@northpole:~$</span> ./advent_of_refactoring --year 2026</div>
+    <h1>Advent of Refactoring<span class="cursor">_</span></h1>
+    <p class="lead">
+      Добро пожаловать в IT-отдел Северного полюса! Код здесь писали эльфы ещё в 1987-м:
+      он работает, но трогать его страшно. С 1 по 24 декабря каждый день приходит новый тикет.
+    </p>
+    <div class="rule">
+      ⚖ Правило Северного полюса: после рефакторинга программа делает <b>ровно то же самое</b>.
+      Меняется только то, как код читается и насколько легко его менять.
+    </div>
+    <div id="status" class="status"></div>
+  </header>
+
+  <div class="layout">
+    <section id="grid" class="grid" aria-label="Дни календаря"></section>
+
+    <aside class="alerts" aria-label="Алерты">
+      <div class="alerts-bar">
+        <span class="alerts-name">ALERTS</span>
+        <span id="alerts-new" class="alerts-new"></span>
+        <span class="live">● live</span>
+      </div>
+      <div id="alerts-list" class="alerts-list"></div>
+      <div class="alerts-note">
+        Алерты — не рефакторинг. Здесь код <b>сломан</b> или <b>дырявый</b>, и его надо починить.
+        Когда придёт следующий, не знает никто.
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    🍪 выходной, задачка поменьше · ✓ отмечено как сделанное (хранится только в твоём браузере)
+    <div class="credits">
+      <div class="prompt"><span class="ps1">elf@northpole:~$</span> git log --format='%an' | sort -u</div>
+      <div><a href="https://t.me/SchwarzerWolf" target="_blank" rel="noopener">Кристина Шараева</a> <span class="dim">(@SchwarzerWolf)</span></div>
+      <div>Claude <span class="dim">(соавтор, Anthropic)</span></div>
+    </div>
+  </footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>
